@@ -3,7 +3,7 @@ tags:
   - project/aika-og
   - relics
   - protocol
-updated: 2026-10-21
+updated: 2026-11-27
 ---
 
 # Aika OG - Reliquias 2026-10-21
@@ -25,3 +25,9 @@ Não alterar `GameProtocol`, `EncDec`, chaves nem cliente com base apenas em nom
 Verificação: falhas de movimento que passam isoladas podem vir de mobs remanescentes em `WorldEntitySpatialIndex`, porque a separação de combate consulta todos os vizinhos. Fixtures de perseguição/ataque à distância agora iniciam índice vazio e restauram `WorldDataService` no descarte, sem remover asserções ou alterar o combate para satisfazer testes.
 
 Resultado final: build da solução aprovado;1493testes GameServer aprovados,10ignorados,0falhas. Baseline anterior1435/10/0. Resultado em `C:/Projetcts/aika-og/artifacts/relic-20261021/gameserver-verified.trx`; SQL somente em bancos descartáveis. Migração real, aprimoramento econômico e validação de gameplay permanecem pendentes.
+
+## Cobertura de Mirza e Zeelant em 27/11/2026
+
+A última rodada padrão, encerrada às 00:48, coletou 434 pacotes de saída e zero bytes de entrada. O catálogo ficou sem aparições. Os sete Guardas Combatentes de Mirza importados em outubro continuam como a evidência histórica. Em Zeelant, o templo `3339` em `(2236, 944)` e as pedras `2913–2915` vêm da referência local. As duas áreas ainda precisam de captura de guardas e buffs.
+
+O modo `Coletar-Devir.cmd ndis` recuperou a entrada em Regenshein e já pode ser usado antes de entrar no alcance dos defensores. As instruções x86 que relacionam o byte `+0x1ED`, a faixa de buff e o prazo visual estão em [[Aika OG - Mapa de assembly do cliente e captura#Guardas e pedras no OG]].

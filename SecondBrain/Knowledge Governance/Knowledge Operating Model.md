@@ -1,9 +1,9 @@
-﻿---
+---
 tags:
   - second-brain
   - governance
   - operating-model
-updated: 2026-07-16
+updated: 2026-11-27
 ---
 
 # Knowledge Operating Model
@@ -21,7 +21,7 @@ Manter o Second Brain como memoria persistente de arquitetura, produto, qualidad
 
 ## Raiz operacional do vault
 
-- A raiz operacional atual e `C:\Users\root4\OneDrive\Documents\Projetcts\SecondBrain`.
+- A raiz operacional atual e `C:\Projects\SecondBrain`.
 - O conteudo principal fica no namespace `SecondBrain/` dentro da raiz.
 - A configuracao `.obsidian` da raiz deve ser tratada como configuracao ativa enquanto seus paths apontarem para `SecondBrain/...`.
 - A subpasta `SecondBrain/.obsidian` e configuracao secundaria/herdada; nao deve orientar reorganizacoes sem verificacao manual.

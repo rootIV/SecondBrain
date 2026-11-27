@@ -1,9 +1,9 @@
-﻿---
+---
 tags:
   - second-brain
   - moc
   - knowledge-management
-updated: 2026-11-02
+updated: 2026-11-27
 ---
 
 # Second Brain - MOC
@@ -50,8 +50,8 @@ Mapa operacional do vault. Este arquivo e o ponto de entrada para agentes e manu
 
 ## Fontes oficiais
 
-- Vault: `C:\Users\root4\OneDrive\Documents\Projetcts\SecondBrain`
-- Conteudo principal do vault: `C:\Users\root4\OneDrive\Documents\Projetcts\SecondBrain\SecondBrain`
+- Vault: `C:\Projects\SecondBrain`
+- Conteudo principal do vault: `C:\Projects\SecondBrain\SecondBrain`
 - Projetos:
   - `C:\Users\root4\OneDrive\Documents\Projetcts\Lotojogo`
   - `C:\Users\Vitor\Documents\Projects\aika_og`

@@ -3,7 +3,7 @@ tags:
   - project/aika-og
   - architecture
   - game-server
-updated: 2026-11-04
+updated: 2026-11-27
 ---
 
 # Aika OG - MOC
@@ -42,6 +42,8 @@ updated: 2026-11-04
 - [[Aika OG - Diamantes Catharina e Modo Teste 2026-10-23]]: missão 1522 e variantes com recompensa percentual de XP; limites, preservação de overrides e testes; homologação no jogo pendente.
 
 ## Documentacao oficial do client
+
+- [[Aika OG - Mapa de assembly do cliente e captura]] — offsets x86 por SHA-256, faixa e prazo de buffs, inventário e captura NDIS no oficial.
 
 - [[Aika OG - Client - Documentacao Oficial]]: referência do executável atual, assembly, protocolo, arquivos, atributos, funcionalidades implementadas e pendentes; identidade binária e verificações técnicas próprias.
 

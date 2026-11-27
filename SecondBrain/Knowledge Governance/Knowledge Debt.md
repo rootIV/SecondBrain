@@ -3,7 +3,7 @@ tags:
   - second-brain
   - debt
   - knowledge-quality
-updated: 2026-11-04
+updated: 2026-11-27
 ---
 
 # Knowledge Debt
@@ -429,3 +429,9 @@ Atualização2026-10-11: [[Aika OG - Lojas e Recaptura 2026-10-11]] registra rep
 ## Aika OG — textos dos painéis, 2026-11-08
 
 - [[Aika OG - Textos dos Paineis Oficiais 2026-11-04]]: recuperação aplicada de 2.341 campos nas cenas/tabela principais; confirmar visualmente cortes, acentos e tooltips. Arquivos auxiliares (ConvertCoreDesc, DevirDesc, EventTradeDesc, GCDesc, OverCoreDesc, BTInfoText, EFDesc, loadtext, ActionText e randomoption) exigem contratos de campos/índices/efeitos antes de importar; alguns conservam textos asiáticos. Diferenças de geometria e painéis exclusivos BR/ES não provam suporte no OG. Dados de menus do servidor oficial não foram obtidos; preservar capturas/customizações locais.
+
+## Aika OG — recebimento dos coletores e inventário em 27/11/2026
+
+- Netsh/NDIS recebeu o tráfego e o decoder existente aceitou os frames. A origem da perda de visibilidade IN no socket bruto e no PktMon continua em aberto. O modo NDIS foi verificado na Ethernet física e observa somente o sentido servidor–cliente.
+- A janela de 140 espaços do oficial pede contrato de slots diferente do OG. A janela opcional agrupada dos 120 slots segue como análise, sem validação de uma implementação no cliente OG.
+- A última coleta padrão de 27/11 às 00:48 registrou 434 pacotes de saída e zero bytes de entrada. Mirza e Zeelant seguem sem captura de guardas e buffs dessa sessão. Repetir no modo `Coletar-Devir.cmd ndis` e exigir registros de aparição na área antes de publicar posições. Ver [[Aika OG - Mapa de assembly do cliente e captura#Transporte oficial e cobertura da coleta]].

@@ -3,7 +3,7 @@ tags:
   - project/aika-og
   - protocol
   - packets
-updated: 2026-07-14
+updated: 2026-11-27
 ---
 
 # Aika OG - PacketDispatcher e Protocolo
@@ -219,3 +219,7 @@ O output de descriptografia mostra somente cabecalho e `data`, sem repetir o pac
 - `0x11D` responde coordenadas de membro da party.
 - Dano com Uniao Divina pode atualizar HP de dois personagens: alvo original e templaria linked. O fluxo atual envia refresh HP/MP para o alvo redirecionado quando ha sessao ativa.
 - `EncDec` nao foi alterado nesta etapa.
+
+## Coleta do oficial por NDIS em 27/11/2026
+
+A sessão oficial continua TCP IPv4 na porta 8822. Onde socket bruto e PktMon registraram zero entrada, a captura passiva na placa Ethernet via NDIS produziu 20.808 bytes e 299 frames aceitos pelo decoder existente. `status.json` permite distinguir falta de recepção, falha na remontagem e ausência de aparições. Importações do oficial, SHA-256, evidência por build e âncoras do cliente OG em [[Aika OG - Mapa de assembly do cliente e captura]].
